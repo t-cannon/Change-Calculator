@@ -1,14 +1,25 @@
-
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8">
-    <title>Change Calculator</title>
-  </head>
-  <body>
-    <!-- Write your markup here -->
 
-    <!-- Don't forget to add your <script> tag here -->
+<head>
+  <meta charset="utf-8">
+  <title>Change Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-  </body>
+<body>
+  <div class="container">
+  <h1>Change Calculator</h1>
+<input id="amount-due" type="text" placeholder="#amount-due" />
+<input id="amount-received" type="text" placeholder="#amount-received" />
+<button id="calculate-change" onclick="handleClickEvent()">Calculate</button>
+<p id="dollars-output">0</p>
+<p id="quarters-output">0</p>
+<p id="dimes-output">0</p>
+<p id="nickels-output">0</p>
+<p id="pennies-output">0</p>
+<script src="main.js" charset="utf-8"></script>
+</div>
+</body>
+
 </html>

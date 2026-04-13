@@ -1,0 +1,79 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body { background-image: url('https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    min-height: 100vh; 
+    margin: 0; }
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 320px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 22px;
+  color: #333;
+  margin-top: 0;
+}
+
+input, button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+button {
+  background-color: #181d87;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  padding: 10px 15px;
+  margin: 8px 0;
+  background: #fdfdfd;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  color: #555;
+  font-weight: 600;
+}
+
+p span {
+  color: #28a745;
+  font-family: monospace;
+  font-size: 1.1em;
+}
+
+#dollars-output::before { content: "Dollars: "; }
+#quarters-output::before { content: "Quarters: "; }
+#dimes-output::before { content: "Dimes: "; }
+#nickels-output::before { content: "Nickels: "; }
+#pennies-output::before { content: "Pennies: "; }
